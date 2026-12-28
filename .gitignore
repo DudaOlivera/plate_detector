@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+plates/
+full_images/
+
+.vscode/
+.idea/
+.pytest_cache/
+
+# Vídeos de teste e saídas locais
+*.mp4
+*.avi
+*.mkv
+*.mov
+client/plates_data.json

@@ -1,0 +1,10 @@
+streamlit
+grpcio
+grpcio-tools
+protobuf
+opencv-python
+numpy
+pymongo
+easyocr
+ultralytics
+torch

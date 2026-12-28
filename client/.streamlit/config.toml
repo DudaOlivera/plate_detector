@@ -1,0 +1,3 @@
+[server]
+# Limite de upload em MB (padrão do Streamlit: 200)
+maxUploadSize = 500
